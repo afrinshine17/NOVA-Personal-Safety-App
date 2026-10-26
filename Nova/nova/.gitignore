@@ -1,0 +1,98 @@
+# ---------------------------------------------------------
+# NOVA — Git Ignore Policy
+# ---------------------------------------------------------
+
+# Flutter & Dart Build Artifacts
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+
+# Android Build Outputs & Local Environment
+android/.gradle/
+android/local.properties
+android/**/local.properties
+android/app/GeneratedPluginRegistrant.java
+android/app/build/
+android/captures/
+**/android/.gradle/
+
+# Output Packages and Binaries
+dist/*.apk
+dist/*.aab
+*.apk
+*.aab
+*.dex
+
+# iOS / macOS Generated Artifacts
+ios/.symlinks/
+ios/Pods/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/ephemeral/
+macos/Pods/
+macos/Flutter/ephemeral/
+
+# Web Generated Artifacts
+build/web/
+
+# Security, Signing Keys, and Credentials
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+google-services.json
+GoogleService-Info.plist
+
+# Python & Data Science Caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+ENV/
+
+# Test Reports and Coverage
+coverage/
+*.lcov
+test-results/
+
+# Temporary Archives and Diagnostics
+*.zip
+*.tar.gz
+*.log
+*.tmp
+*.bak
+
+# IDE & Editor Local Settings
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+*.macports
+*.orig
+*.rej
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.user
+*.userosscache
+*.sln.docstates
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini

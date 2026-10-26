@@ -1,0 +1,172 @@
+{
+  "users": [
+    {
+      "uid": "mock_uid_123",
+      "name": "Alex Mercer",
+      "email": "alex.mercer@safety.com",
+      "phone": "+1 555-0199",
+      "createdAt": "2026-06-15T12:00:00.000Z"
+    },
+    {
+      "uid": "mock_uid_456",
+      "name": "Elena Smith",
+      "email": "elena.smith@safety-test.com",
+      "phone": "+1 555-9876",
+      "createdAt": "2026-07-01T15:30:20.100Z"
+    }
+  ],
+  "emergency_contacts": [
+    {
+      "id": "mock_c1",
+      "userId": "mock_uid_123",
+      "name": "Sarah Mercer",
+      "phoneNumber": "+1 555-0144",
+      "relationship": "Spouse",
+      "createdAt": "2026-07-05T09:00:00.000Z"
+    },
+    {
+      "id": "mock_c2",
+      "userId": "mock_uid_123",
+      "name": "Dr. Arthur Pendelton",
+      "phoneNumber": "+1 555-0177",
+      "relationship": "Doctor",
+      "createdAt": "2026-07-07T14:45:00.000Z"
+    },
+    {
+      "id": "mock_c3",
+      "userId": "mock_uid_123",
+      "name": "Officer Davis",
+      "phoneNumber": "+1 555-0155",
+      "relationship": "Friend",
+      "createdAt": "2026-07-10T11:20:00.000Z"
+    },
+    {
+      "id": "mock_c4",
+      "userId": "mock_uid_123",
+      "name": "Emma Mercer",
+      "phoneNumber": "+1 555-0188",
+      "relationship": "Sibling",
+      "createdAt": "2026-07-12T16:10:00.000Z"
+    },
+    {
+      "id": "mock_c5",
+      "userId": "mock_uid_123",
+      "name": "John Doe",
+      "phoneNumber": "+1 555-0122",
+      "relationship": "Friend",
+      "createdAt": "2026-07-13T10:05:00.000Z"
+    }
+  ],
+  "activity_logs": [
+    {
+      "id": "mock_l1",
+      "userId": "mock_uid_123",
+      "action": "Login",
+      "details": "Logged in from security mobile device client",
+      "timestamp": "2026-07-15T02:30:00.000Z"
+    },
+    {
+      "id": "mock_l2",
+      "userId": "mock_uid_123",
+      "action": "Contact Added",
+      "details": "Added emergency contact: Sarah Mercer (Spouse)",
+      "timestamp": "2026-07-15T03:30:00.000Z"
+    },
+    {
+      "id": "mock_l3",
+      "userId": "mock_uid_123",
+      "action": "Contact Added",
+      "details": "Added emergency contact: Dr. Arthur Pendelton (Doctor)",
+      "timestamp": "2026-07-15T04:30:00.000Z"
+    },
+    {
+      "id": "mock_l4",
+      "userId": "mock_uid_123",
+      "action": "Location Updated",
+      "details": "Tracker coordinates synced: [12.9716, 77.5946]",
+      "timestamp": "2026-07-15T05:30:00.000Z"
+    },
+    {
+      "id": "mock_l5",
+      "userId": "mock_uid_123",
+      "action": "Contact Added",
+      "details": "Added emergency contact: Officer Davis (Friend)",
+      "timestamp": "2026-07-15T06:30:00.000Z"
+    },
+    {
+      "id": "mock_l6",
+      "userId": "mock_uid_123",
+      "action": "SOS Activated",
+      "details": "SOS alert initialized at Coordinates [12.9716, 77.5946]",
+      "timestamp": "2026-07-15T07:30:00.000Z"
+    },
+    {
+      "id": "mock_l7",
+      "userId": "mock_uid_123",
+      "action": "SOS Resolved",
+      "details": "Active emergency status cleared by user",
+      "timestamp": "2026-07-15T08:30:00.000Z"
+    },
+    {
+      "id": "mock_l8",
+      "userId": "mock_uid_123",
+      "action": "Contact Added",
+      "details": "Added emergency contact: Emma Mercer (Sibling)",
+      "timestamp": "2026-07-15T09:30:00.000Z"
+    },
+    {
+      "id": "mock_l9",
+      "userId": "mock_uid_123",
+      "action": "Contact Added",
+      "details": "Added emergency contact: John Doe (Friend)",
+      "timestamp": "2026-07-15T10:30:00.000Z"
+    },
+    {
+      "id": "mock_l10",
+      "userId": "mock_uid_123",
+      "action": "Location Updated",
+      "details": "Tracker coordinates synced: [12.9719, 77.5950]",
+      "timestamp": "2026-07-15T11:30:00.000Z"
+    }
+  ],
+  "alerts": [
+    {
+      "id": "mock_a1",
+      "userId": "mock_uid_123",
+      "latitude": 12.9700,
+      "longitude": 77.5900,
+      "timestamp": "2026-07-15T07:30:00.000Z",
+      "status": "RESOLVED"
+    },
+    {
+      "id": "mock_a2",
+      "userId": "mock_uid_123",
+      "latitude": 12.9720,
+      "longitude": 77.5920,
+      "timestamp": "2026-07-15T09:30:00.000Z",
+      "status": "RESOLVED"
+    },
+    {
+      "id": "mock_a3",
+      "userId": "mock_uid_123",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "timestamp": "2026-07-15T11:30:00.000Z",
+      "status": "RESOLVED"
+    }
+  ],
+  "locations": [
+    {
+      "userId": "mock_uid_123",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "updatedAt": "2026-07-15T12:00:00.000Z"
+    },
+    {
+      "userId": "mock_uid_456",
+      "latitude": 37.7749,
+      "longitude": -122.4194,
+      "updatedAt": "2026-07-15T12:05:00.000Z"
+    }
+  ]
+}

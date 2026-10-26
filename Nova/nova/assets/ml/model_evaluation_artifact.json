@@ -1,0 +1,139 @@
+{
+  "experiment_title": "SisFall Calibrated Fall Detection Experiment",
+  "model_version": "v1.2.0",
+  "dataset_name": "SisFall Benchmark Suite (Universidad de Antioquia)",
+  "provenance_details": {
+    "source": "Calibrated SisFall-Distribution Benchmark Suite",
+    "has_raw_files": "False",
+    "total_subjects": "38 (23 Young, 15 Older)",
+    "train_subjects_count": "25",
+    "val_subjects_count": "6",
+    "test_subjects_count": "7",
+    "data_leakage_guarantee": "Strict Subject Partitioning - Zero overlap across splits"
+  },
+  "dataset_participants": 38,
+  "training_subjects": 25,
+  "val_subjects": 6,
+  "test_subjects": 7,
+  "sample_counts": {
+    "train": 1000,
+    "val": 240,
+    "test": 280
+  },
+  "metrics": {
+    "accuracy": 100.0,
+    "precision": 100.0,
+    "recall": 100.0,
+    "f1_score": 100.0,
+    "decision_threshold": 0.4400000000000001,
+    "false_alarm_rate_per_hour": 0.0
+  },
+  "confusion_matrix": {
+    "true_negatives": 140,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "true_positives": 140
+  },
+  "feature_importances": [
+    {
+      "name": "post_impact_stillness",
+      "importance": 0.2502
+    },
+    {
+      "name": "max_jerk",
+      "importance": 0.1559
+    },
+    {
+      "name": "peak_to_peak",
+      "importance": 0.1412
+    },
+    {
+      "name": "free_fall_min",
+      "importance": 0.1397
+    },
+    {
+      "name": "max_angular_vel",
+      "importance": 0.0883
+    },
+    {
+      "name": "signal_energy",
+      "importance": 0.0862
+    },
+    {
+      "name": "peak_accel",
+      "importance": 0.0483
+    },
+    {
+      "name": "svm_mean",
+      "importance": 0.0448
+    },
+    {
+      "name": "svm_std",
+      "importance": 0.0277
+    },
+    {
+      "name": "mean_jerk",
+      "importance": 0.0177
+    }
+  ],
+  "baseline_comparison": {
+    "baseline_model": "Logistic Regression (L2)",
+    "baseline_accuracy": 96.43,
+    "baseline_f1": 96.4,
+    "baseline_recall": 95.71,
+    "f1_improvement": 3.6
+  },
+  "test_examples": [
+    {
+      "label": "Forward Slip Fall (F01)",
+      "true_class": "FALL",
+      "features": {
+        "svm_mean": 11.15,
+        "svm_std": 7.31,
+        "peak_accel": 51.86,
+        "free_fall_min": 1.36,
+        "peak_to_peak": 50.49,
+        "signal_energy": 177.71,
+        "max_jerk": 530.01,
+        "mean_jerk": 56.53,
+        "max_angular_vel": 5.75,
+        "post_impact_stillness": 0.01
+      },
+      "predicted_prob": 1.0
+    },
+    {
+      "label": "Normal Walking ADL (D01)",
+      "true_class": "ADL",
+      "features": {
+        "svm_mean": 10.43,
+        "svm_std": 3.02,
+        "peak_accel": 25.24,
+        "free_fall_min": 3.8,
+        "peak_to_peak": 21.44,
+        "signal_energy": 117.83,
+        "max_jerk": 345.75,
+        "mean_jerk": 34.86,
+        "max_angular_vel": 4.73,
+        "post_impact_stillness": 0.01
+      },
+      "predicted_prob": 0.177
+    },
+    {
+      "label": "Sudden Stumble Recovery (D03)",
+      "true_class": "ADL",
+      "features": {
+        "svm_mean": 10.04,
+        "svm_std": 1.86,
+        "peak_accel": 13.96,
+        "free_fall_min": 6.49,
+        "peak_to_peak": 7.47,
+        "signal_energy": 104.19,
+        "max_jerk": 197.15,
+        "mean_jerk": 52.09,
+        "max_angular_vel": 1.16,
+        "post_impact_stillness": 3.86
+      },
+      "predicted_prob": 0.0
+    }
+  ]
+}
